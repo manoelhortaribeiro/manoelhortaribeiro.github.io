@@ -1,5 +1,12 @@
 [
   {
+    "title": "Desk Rejections are Frustrating but Necessary",
+    "subtitle": "In response to the flood of very low-quality, often unreadable AI-generated papers, Computer Science venues have begun adopting stricter desk-rejection policies.",
+    "link": "https://doomscrollingbabel.manoel.xyz/p/desk-rejections-are-frustrating-but",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/c7ed7f8f-a680-4a4e-a005-5285cf3a633f_1536x1024.png",
+    "date": "Thu, 29 Oct 2026 13:18:14 GMT"
+  },
+  {
     "title": "AI Comes for Peer Reviewing",
     "subtitle": "A new paper by Gary King and Steven Worthington argues that, compared to very nicely compensated human reviews, “AI-generated article reviews are now better, by every measure (they) could construct.” Their setup was fairly straightforward; they had Claude Opus 4.8 on max reasoning and a clearly AI-generated prompt asking the model to generate a comprehensive review (see",
     "link": "https://doomscrollingbabel.manoel.xyz/p/ai-comes-for-peer-reviewing",
@@ -12,12 +19,5 @@
     "link": "https://doomscrollingbabel.manoel.xyz/p/empiricism-comes-for-mathematics",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/d124bcd9-d298-4d87-812f-fe07913c2235_1672x941.png",
     "date": "Mon, 12 Oct 2026 14:02:57 GMT"
-  },
-  {
-    "title": "Of Mottes, Baileys, and Stochastic Parrots 🦜",
-    "subtitle": "Every six months, Twitter and Bluesky circle back to whether LLMs are “stochastic parrots,” though the debate has become increasingly confusing as proponents of the metaphor have started using it in very different ways.",
-    "link": "https://doomscrollingbabel.manoel.xyz/p/of-mottes-baileys-and-stochastic",
-    "image": "https://substack-post-media.s3.amazonaws.com/public/images/4c6dd437-1ec2-4990-ac73-4714f0a4efa0_1672x941.png",
-    "date": "Fri, 02 Oct 2026 13:52:23 GMT"
   }
 ]
