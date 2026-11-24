@@ -1,5 +1,12 @@
 [
   {
+    "title": "Bad AI Takes of the Week",
+    "subtitle": "Math is not dead, AI detectors are pretty good.",
+    "link": "https://doomscrollingbabel.manoel.xyz/p/bad-ai-takes-of-the-week",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/21258f62-7141-49c8-a6eb-499e03785d1b_1672x941.png",
+    "date": "Mon, 23 Nov 2026 15:04:16 GMT"
+  },
+  {
     "title": "What does ChatGPT say about the election? Depends on who’s asking!",
     "subtitle": "Today’s post is a repost from the Algorithms+Elections Project at Princeton.",
     "link": "https://doomscrollingbabel.manoel.xyz/p/what-does-chatgpt-say-about-the-election",
@@ -12,12 +19,5 @@
     "link": "https://doomscrollingbabel.manoel.xyz/p/musings-about-letters-of-recommendation",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/558061ec-ab6f-4d1e-867f-d18cc3d739f8_1672x941.png",
     "date": "Mon, 09 Nov 2026 19:51:15 GMT"
-  },
-  {
-    "title": "Desk Rejections are Frustrating but Necessary",
-    "subtitle": "In response to the flood of very low-quality, often unreadable AI-generated papers, Computer Science venues have begun adopting stricter desk-rejection policies.",
-    "link": "https://doomscrollingbabel.manoel.xyz/p/desk-rejections-are-frustrating-but",
-    "image": "https://substack-post-media.s3.amazonaws.com/public/images/c7ed7f8f-a680-4a4e-a005-5285cf3a633f_1536x1024.png",
-    "date": "Thu, 29 Oct 2026 13:18:14 GMT"
   }
 ]
