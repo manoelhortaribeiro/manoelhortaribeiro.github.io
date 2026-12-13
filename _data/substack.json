@@ -1,5 +1,12 @@
 [
   {
+    "title": "A Mental Model for PhD Programs",
+    "subtitle": "PhD programs are long, multi-year apprenticeships that train researchers as they produce original research.",
+    "link": "https://doomscrollingbabel.manoel.xyz/p/a-mental-model-for-phd-programs",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/59d58565-2ddb-4ef7-8c4b-8699b051edeb_1672x941.png",
+    "date": "Sat, 12 Dec 2026 16:57:37 GMT"
+  },
+  {
     "title": "After the election, ChatGPT will (sometimes) tell you who you should have voted for",
     "subtitle": "Today’s post is a repost from the Algorithms+Elections Project at Princeton.",
     "link": "https://doomscrollingbabel.manoel.xyz/p/after-the-election-chatgpt-will-sometimes",
@@ -12,12 +19,5 @@
     "link": "https://doomscrollingbabel.manoel.xyz/p/bad-ai-takes-of-the-week",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/21258f62-7141-49c8-a6eb-499e03785d1b_1672x941.png",
     "date": "Mon, 23 Nov 2026 15:04:16 GMT"
-  },
-  {
-    "title": "What does ChatGPT say about the election? Depends on who’s asking!",
-    "subtitle": "Today’s post is a repost from the Algorithms+Elections Project at Princeton.",
-    "link": "https://doomscrollingbabel.manoel.xyz/p/what-does-chatgpt-say-about-the-election",
-    "image": "https://substackcdn.com/image/fetch/$s_!wOko!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F358b5b82-69d1-4093-80d3-0f64ed153247_3840x2160.png",
-    "date": "Sun, 15 Nov 2026 14:44:24 GMT"
   }
 ]
