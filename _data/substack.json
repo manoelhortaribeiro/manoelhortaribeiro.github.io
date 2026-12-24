@@ -1,5 +1,12 @@
 [
   {
+    "title": "What a Postdoc is For",
+    "subtitle": "Postdocs are relatively short (in CS often ~2 years), temporary research positions that are meant to give you an extra edge on the research job market (either in academia or in industry).",
+    "link": "https://doomscrollingbabel.manoel.xyz/p/what-a-postdoc-is-for",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/7749f93f-d201-4e40-afb4-e88600146308_1774x887.png",
+    "date": "Wed, 23 Dec 2026 14:04:45 GMT"
+  },
+  {
     "title": "A Mental Model for PhD Programs",
     "subtitle": "PhD programs are long, multi-year apprenticeships that train researchers as they produce original research.",
     "link": "https://doomscrollingbabel.manoel.xyz/p/a-mental-model-for-phd-programs",
@@ -12,12 +19,5 @@
     "link": "https://doomscrollingbabel.manoel.xyz/p/after-the-election-chatgpt-will-sometimes",
     "image": "https://substackcdn.com/image/fetch/$s_!GByI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2166d0e-dc0c-4969-995f-c4e778c06f9a_2048x1152.png",
     "date": "Fri, 27 Nov 2026 17:01:24 GMT"
-  },
-  {
-    "title": "Bad AI Takes of the Week",
-    "subtitle": "Math is not dead, AI detectors are pretty good.",
-    "link": "https://doomscrollingbabel.manoel.xyz/p/bad-ai-takes-of-the-week",
-    "image": "https://substack-post-media.s3.amazonaws.com/public/images/21258f62-7141-49c8-a6eb-499e03785d1b_1672x941.png",
-    "date": "Mon, 23 Nov 2026 15:04:16 GMT"
   }
 ]
