@@ -1,5 +1,12 @@
 [
   {
+    "title": "Navigating AI Use in Research",
+    "subtitle": "I don’t know exactly what the right way to incorporate AI into research is!",
+    "link": "https://doomscrollingbabel.manoel.xyz/p/navigating-ai-use-in-research",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/64cff60f-28ff-4afc-a083-15643127ca82_1672x941.png",
+    "date": "Sat, 26 Dec 2026 11:24:06 GMT"
+  },
+  {
     "title": "What a Postdoc is For",
     "subtitle": "Postdocs are relatively short (in CS often ~2 years), temporary research positions that are meant to give you an extra edge on the research job market (either in academia or in industry).",
     "link": "https://doomscrollingbabel.manoel.xyz/p/what-a-postdoc-is-for",
@@ -12,12 +19,5 @@
     "link": "https://doomscrollingbabel.manoel.xyz/p/a-mental-model-for-phd-programs",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/59d58565-2ddb-4ef7-8c4b-8699b051edeb_1672x941.png",
     "date": "Sat, 12 Dec 2026 16:57:37 GMT"
-  },
-  {
-    "title": "After the election, ChatGPT will (sometimes) tell you who you should have voted for",
-    "subtitle": "Today’s post is a repost from the Algorithms+Elections Project at Princeton.",
-    "link": "https://doomscrollingbabel.manoel.xyz/p/after-the-election-chatgpt-will-sometimes",
-    "image": "https://substackcdn.com/image/fetch/$s_!GByI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2166d0e-dc0c-4969-995f-c4e778c06f9a_2048x1152.png",
-    "date": "Fri, 27 Nov 2026 17:01:24 GMT"
   }
 ]
